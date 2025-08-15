@@ -6,7 +6,7 @@ https://shop.insidegadgets.com/product/gameboy-usb-keyboard-adapter/
 Adds mouse support (at least for some logitech mice)
 
 For use with this GBDK example:
-
+https://github.com/bbbbbr/gameboy-usb-mouse
 
 If the modified firmware gets too large and the flasher tool gives an error, see:
 https://github.com/atc1441/chflasher/issues/5#issuecomment-3190243433
