@@ -1,6 +1,18 @@
 # CH559sdccUSBHost
 
+Modified version of the firmware for use with the Inside Gadgets USB adapter
+https://shop.insidegadgets.com/product/gameboy-usb-keyboard-adapter/
 
+Adds mouse support (at least for some logitech mice)
+
+For use with this GBDK example:
+
+
+If the modified firmware gets too large and the flasher tool gives an error, see:
+https://github.com/atc1441/chflasher/issues/5#issuecomment-3190243433
+
+
+--------------------------------------------
 
 Code for the CH559 chip from WCH to use as a USB host, you can connect a mouse or keyboard to it and it will output a simple protocol via serial port 1.
 
