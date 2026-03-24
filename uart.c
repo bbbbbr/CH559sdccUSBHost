@@ -187,7 +187,7 @@ void sendHidPollMSG(unsigned char msgtype, unsigned short length, unsigned char 
 
             // Only transfer if there is movement or button presses
             // if (buttons != 0) {
-            if ((x_delta_u16 != 0) || (y_delta_u16 != 0) || (buttons != 0)) {
+            if ((x_delta_u16 != 0) || (y_delta_u16 != 0) || (buttons != buttons_prev)) {
                 // Sending more than 3 bytes results in some kind of overflow/stomping of previous data, perhaps on the AVR side
 
                 // Send buttons with 
